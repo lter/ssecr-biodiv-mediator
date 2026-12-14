@@ -9,7 +9,7 @@ install.packages(c("googledrive", "httpuv"))
 library(googledrive)
 
 #Authenticating my Gmail in R
-googledrive::drive_auth(email = "erhunmwunse.a@gmail.com!")
+googledrive::drive_auth(email = "xxxxx!")
 
 #Authorizing R to access my Google Drive 
 googledrive::drive_auth(
@@ -21,7 +21,7 @@ googledrive::drive_auth(
   token = NULL)
 
 #Accessing the folder where we have our data
-drive_url <- googledrive::as_id("https://drive.google.com/drive/u/0/folders/1olV4ilBlOCpOIdMgfufhGHxC12RCy3M1")
+drive_url <- googledrive::as_id("xxxx")
 
 drive_folder <- googledrive::drive_ls(path = drive_url)
 drive_folder
@@ -39,7 +39,7 @@ for(focal_file in drive_folder$name){
 }
 
 # I already have the downloaded files on my PC
-setwd("C:/Users/sylvi/Desktop/Scholarship/2026/Leadership_courses/LTER_SSCER/Data")
+setwd("C:/Leadership_courses/LTER_SSCER/Data")
 
 #==================================================================================
 #Load the package for loading Excel files into R
